@@ -1,4 +1,4 @@
-# Welcome to Marcus Cazzolas Wiki! 
+# Welcome to Marcus Cazzolas Wiki
 
 **I currently study Media Design at Stockholm Science and Innovation school.**
 
