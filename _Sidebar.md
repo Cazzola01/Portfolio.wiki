@@ -4,13 +4,13 @@
 
 **My Projects**
 
-* [Website]()
+* [Website](https://github.com/Cazzola01/Portfolio/wiki/Website)
 
 * [CAD](https://github.com/Cazzola01/Portfolio/wiki/CAD)
 
-* [Games](https://github.com/Cazzola01/Portfolio/wiki/Website)
+* [Games](https://github.com/Cazzola01/Portfolio/wiki/Games)
 
-* [Movies]()
+* [Movies](https://github.com/Cazzola01/Portfolio/wiki/Movies)
 
-* [Programmering]()
+* [Programming](https://github.com/Cazzola01/Portfolio/wiki/Programming)
 
