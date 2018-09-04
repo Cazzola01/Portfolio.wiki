@@ -1,6 +1,8 @@
 ## I have done some basic programming in JavaScript and C#
 
-### I did a code that could "sum", "subtract" and "multiply" the digits that the user puts in
+### I am pretty good at math and I think it is fun. Programming is pretty similar to math, so I also think it is fun.
+
+### I did a code that could "sum", "subtract" and "multiply" the digits that the user inputs
 
         {
 
@@ -35,4 +37,3 @@
 
             Console.ReadKey();
         }
-
